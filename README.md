@@ -12,8 +12,6 @@ Site estático da Valle Organização Financeira, preparado para GitHub Pages.
 
 ## Atualizações desta versão
 - Inclusão da logo Valle OF no cabeçalho e no rodapé.
-- Abertura e seção de rotina reorganizadas para evitar repetição de mensagens.
-- Layout sem fotografias ou imagens decorativas; permanecem apenas a logo e ícones vetoriais funcionais.
 - Nova seção “Para quem é a Valle OF?”.
 - Nova seção “Mais do que executar tarefas. Entregar organização.”, com seis entregáveis.
 - Links do WhatsApp configurados com a mensagem inicial: “Olá! Conheci a Valle OF pelo site e gostaria de conhecer melhor os serviços.”

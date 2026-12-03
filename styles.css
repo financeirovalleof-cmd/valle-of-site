@@ -40,8 +40,7 @@ button { font: inherit; }
 .menu-toggle { display: none; }
 
 .hero { padding: 82px 0 26px; overflow: hidden; }
-.hero-grid { display: grid; grid-template-columns: minmax(0, 1fr); align-items: start; gap: 42px; min-height: 0; }
-.hero-copy { max-width: 850px; }
+.hero-grid { display: grid; grid-template-columns: 1.05fr .95fr; align-items: center; gap: 82px; min-height: 485px; }
 .eyebrow { display: flex; align-items: center; gap: 11px; color: var(--green-2); font-size: 10px; line-height: 1.4; letter-spacing: 1.65px; font-weight: 700; text-transform: uppercase; }
 .eyebrow-line { width: 26px; height: 1px; background: var(--gold); display: inline-block; }
 .hero h1 { max-width: 620px; margin: 25px 0 20px; font-family: var(--display); font-size: clamp(48px, 5.3vw, 70px); line-height: 1.05; letter-spacing: -4.1px; font-weight: 600; }
@@ -62,12 +61,12 @@ h1 em, h2 em { font-family: var(--serif); font-weight: 400; color: var(--green-2
 .routine-panel {
   position: relative;
   width: 100%;
-  max-width: 100%;
-  justify-self: stretch;
+  max-width: 480px;
+  justify-self: end;
   overflow: hidden;
   background: var(--white);
   border: 1px solid rgba(24,61,52,.08);
-  box-shadow: none;
+  box-shadow: 0 24px 60px rgba(24,61,52,.11);
 }
 .routine-header {
   position: relative;
@@ -233,7 +232,7 @@ h1 em, h2 em { font-family: var(--serif); font-weight: 400; color: var(--green-2
   .site-nav a { padding: 12px 2px; border-bottom: 1px solid var(--line); }
   .site-nav .nav-contact { margin-top: 10px; padding: 11px 13px; border: 1px solid #b8c5ba; }
   .hero { padding-top: 58px; }
-  .hero-grid { grid-template-columns: 1fr; gap: 30px; min-height: 0; }
+  .hero-grid { grid-template-columns: 1fr; gap: 44px; min-height: 0; }
   .eyebrow { font-size: 9px; letter-spacing: 1.35px; }
   .hero h1 { max-width: 520px; margin: 22px 0 17px; font-size: clamp(45px, 12vw, 61px); letter-spacing: -3px; }
   .hero-lead { font-size: 14px; }
