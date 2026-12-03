@@ -57,6 +57,76 @@ h1 em, h2 em { font-family: var(--serif); font-weight: 400; color: var(--green-2
 .hero-note { margin-top: 48px; display: flex; align-items: center; gap: 9px; color: var(--muted); font-size: 11px; letter-spacing: .15px; }
 .note-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--gold); }
 
+/* Featured financial routine panel */
+.routine-panel {
+  position: relative;
+  width: 100%;
+  max-width: 480px;
+  justify-self: end;
+  overflow: hidden;
+  background: var(--white);
+  border: 1px solid rgba(24,61,52,.08);
+  box-shadow: 0 24px 60px rgba(24,61,52,.11);
+}
+.routine-header {
+  position: relative;
+  z-index: 1;
+  padding: 29px 31px 30px;
+  color: #fffefa;
+  background: var(--green);
+}
+.routine-kicker {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  color: #c8d6cc;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+.routine-status { display: inline-flex; align-items: center; gap: 7px; color: #dce6dc; font-size: 8px; letter-spacing: 1px; }
+.routine-status i { width: 6px; height: 6px; border-radius: 50%; background: #c7d4a8; box-shadow: 0 0 0 4px rgba(199,212,168,.12); }
+.routine-header h2 {
+  max-width: 390px;
+  margin: 31px 0 13px;
+  font-family: var(--display);
+  font-size: clamp(26px, 2.45vw, 32px);
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -1.4px;
+}
+.routine-header h2 em { color: #d8c8a4; font-family: var(--serif); font-weight: 400; letter-spacing: -1px; }
+.routine-header > p { max-width: 390px; margin: 0; color: #d0dcd3; font-size: 11px; line-height: 1.75; }
+.routine-process { position: relative; z-index: 1; padding: 9px 31px 21px; background: #f5f5ef; }
+.routine-step {
+  display: grid;
+  grid-template-columns: 22px 38px minmax(0,1fr) 12px;
+  gap: 11px;
+  align-items: center;
+  padding: 15px 0;
+  border-bottom: 1px solid #dfe5dc;
+}
+.routine-step-number { align-self: start; padding-top: 8px; color: var(--gold); font-size: 9px; font-weight: 700; letter-spacing: .4px; }
+.routine-step-icon {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  color: var(--green);
+  background: #e6ece4;
+  border: 1px solid #dce5db;
+  border-radius: 50%;
+}
+.routine-step-icon svg { width: 19px; height: 19px; stroke: currentColor; stroke-width: 1.55; stroke-linecap: round; stroke-linejoin: round; }
+.routine-step-copy { display: flex; flex-direction: column; gap: 2px; }
+.routine-step-copy b { color: var(--ink); font-size: 12px; font-weight: 700; }
+.routine-step-copy span { color: #69766e; font-size: 10px; line-height: 1.55; }
+.routine-step-arrow { color: var(--gold); font-size: 14px; }
+.routine-closing { margin: 16px 0 0; color: #53635a; font-size: 10px; line-height: 1.6; }
+.routine-closing strong { color: var(--green); font-weight: 700; }
+.routine-decoration { position: absolute; right: -23px; bottom: -55px; z-index: 0; color: rgba(24,61,52,.035); font-family: var(--serif); font-size: 190px; line-height: 1; pointer-events: none; }
+
 .hero-visual { position: relative; width: 100%; max-width: 455px; min-height: 390px; padding: 31px 32px 22px; background: var(--green); color: white; overflow: hidden; justify-self: end; box-shadow: 0 24px 60px rgba(24,61,52,.12); }
 .visual-topline { display: flex; align-items: center; justify-content: space-between; color: #becdc3; font-size: 9px; letter-spacing: 1.5px; font-weight: 700; }
 .visual-status { display: inline-flex; align-items: center; gap: 7px; color: #d5e3d9; font-size: 8px; }
@@ -168,8 +238,12 @@ h1 em, h2 em { font-family: var(--serif); font-weight: 400; color: var(--green-2
   .hero-lead { font-size: 14px; }
   .hero-actions { align-items: flex-start; flex-direction: column; gap: 19px; }
   .hero-note { margin-top: 29px; }
-  .hero-visual { justify-self: stretch; max-width: none; min-height: 365px; padding: 27px 25px 20px; }
-  .visual-heading { margin-top: 36px; font-size: 34px; }
+  .routine-panel { justify-self: stretch; max-width: none; }
+  .routine-header { padding: 26px 25px 25px; }
+  .routine-header h2 { max-width: 480px; margin-top: 25px; font-size: clamp(27px, 8vw, 34px); }
+  .routine-process { padding: 7px 25px 20px; }
+  .routine-step { grid-template-columns: 20px 36px minmax(0,1fr) 10px; gap: 9px; }
+  .routine-step-icon { width: 36px; height: 36px; }
   .hero-bottom { gap: 14px; justify-content: space-between; padding-top: 35px; font-size: 8px; letter-spacing: .8px; }
   .intro-grid { grid-template-columns: 1fr; gap: 26px; }
   .section-index { margin: 0; }
