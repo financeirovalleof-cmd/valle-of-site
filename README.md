@@ -1,26 +1,32 @@
-# Site Valle Organização Financeira
+# Valle OF — site institucional
 
-Site institucional de página única, responsivo e estático, preparado para GitHub Pages.
+Site institucional estático, responsivo e preparado para GitHub Pages.
 
 ## Arquivos
-- `index.html`: conteúdo e estrutura.
-- `styles.css`: identidade visual e responsividade.
-- `script.js`: menu mobile e ano automático.
-- `contact.js`: configuração de telefone/WhatsApp e e-mail.
-- `assets/favicon.svg`: ícone da marca.
 
-## Contatos já configurados
+- `index.html` — conteúdo e estrutura do site.
+- `styles.css` — identidade visual, tipografia e layout responsivo.
+- `script.js` — menu móvel e preenchimento dos contatos.
+- `contact.js` — telefone, WhatsApp e e-mail comerciais.
+- `assets/favicon.svg` — ícone da marca.
+
+## Contatos
+
+Os contatos ficam centralizados em `contact.js`:
+
 - Telefone: +55 (61) 99904-5027
 - WhatsApp: https://wa.me/5561999045027
 - E-mail: financeirovalleof@gmail.com
 
-Revise o conteúdo, especialmente o escopo efetivamente contratado e as autorizações para operações bancárias e emissão fiscal, antes de publicar.
+## Publicação no GitHub Pages
 
-## Publicar no GitHub Pages
-1. Crie um repositório no GitHub.
-2. Envie todos os arquivos e a pasta `assets`.
-3. No repositório, acesse **Settings > Pages**.
-4. Em **Build and deployment**, selecione **Deploy from a branch**.
-5. Escolha a branch `main` e a pasta `/ (root)`, depois salve.
+1. Envie o conteúdo desta pasta para a raiz do repositório.
+2. Em **Settings > Pages**, selecione **Deploy from a branch**.
+3. Selecione a branch `main` e a pasta `/(root)`.
+4. Salve e aguarde a publicação do GitHub Pages.
 
-O site não utiliza formulário, banco de dados ou servidor próprio. As fontes Google são carregadas externamente; se preferir independência total de serviços externos, remova os links de fontes no `index.html` e a regra `@import` no `styles.css`.
+Não há dependências de servidor, banco de dados ou framework. O site utiliza fontes do sistema e não depende de bibliotecas, fontes externas ou serviços de terceiros.
+
+## Observação de escopo
+
+O texto do site apresenta o escopo comercial informado pela empresa. A execução de rotinas bancárias e a emissão de NFS-e dependem de autorizações formais válidas, dos procedimentos dos sistemas utilizados e da adequação da atividade ao enquadramento cadastral, fiscal e municipal da empresa.
