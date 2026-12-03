@@ -30,7 +30,7 @@
   const contact = window.VALLE_CONTACT;
   if (contact) {
     document.querySelectorAll('[data-whatsapp]').forEach((link) => {
-      link.href = `https://wa.me/${contact.phoneDigits}`;
+      link.href = `https://wa.me/${contact.phoneDigits}?text=${encodeURIComponent(contact.whatsappMessage || "")}`;
     });
     document.querySelectorAll('[data-email]').forEach((link) => {
       link.href = `mailto:${contact.email}`;
