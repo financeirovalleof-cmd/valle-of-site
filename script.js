@@ -1,6 +1,15 @@
 (() => {
+  'use strict';
+
   const menuButton = document.querySelector('.menu-toggle');
   const nav = document.querySelector('#site-nav');
+
+  const closeMenu = () => {
+    if (!menuButton || !nav) return;
+    menuButton.setAttribute('aria-expanded', 'false');
+    menuButton.setAttribute('aria-label', 'Abrir menu');
+    nav.classList.remove('is-open');
+  };
 
   if (menuButton && nav) {
     menuButton.addEventListener('click', () => {
@@ -11,34 +20,49 @@
     });
 
     nav.querySelectorAll('a').forEach((link) => {
-      link.addEventListener('click', () => {
-        menuButton.setAttribute('aria-expanded', 'false');
-        menuButton.setAttribute('aria-label', 'Abrir menu');
-        nav.classList.remove('is-open');
-      });
+      link.addEventListener('click', closeMenu);
     });
 
     document.addEventListener('keydown', (event) => {
-      if (event.key === 'Escape') {
-        menuButton.setAttribute('aria-expanded', 'false');
-        menuButton.setAttribute('aria-label', 'Abrir menu');
-        nav.classList.remove('is-open');
+      if (event.key === 'Escape') closeMenu();
+    });
+
+    document.addEventListener('click', (event) => {
+      if (nav.classList.contains('is-open') &&
+          !nav.contains(event.target) &&
+          !menuButton.contains(event.target)) {
+        closeMenu();
       }
+    });
+
+    window.addEventListener('resize', () => {
+      if (window.matchMedia('(min-width: 721px)').matches) closeMenu();
     });
   }
 
   const contact = window.VALLE_CONTACT;
   if (contact) {
-    document.querySelectorAll('[data-whatsapp]').forEach((link) => {
-      link.href = `https://wa.me/${contact.phoneDigits}?text=${encodeURIComponent(contact.whatsappMessage || "")}`;
-    });
-    document.querySelectorAll('[data-email]').forEach((link) => {
-      link.href = `mailto:${contact.email}`;
-      link.textContent = contact.email;
-    });
-    document.querySelectorAll('[data-phone]').forEach((element) => {
-      element.textContent = contact.phoneDisplay;
-    });
+    const digits = String(contact.phoneDigits || '').replace(/\D/g, '');
+    const message = encodeURIComponent(contact.whatsappMessage || 'Olá! Gostaria de conhecer os serviços da Valle OF.');
+
+    if (digits) {
+      document.querySelectorAll('[data-whatsapp]').forEach((link) => {
+        link.href = `https://wa.me/${digits}?text=${message}`;
+      });
+    }
+
+    if (contact.email) {
+      document.querySelectorAll('[data-email]').forEach((link) => {
+        link.href = `mailto:${contact.email}`;
+        link.textContent = contact.email;
+      });
+    }
+
+    if (contact.phoneDisplay) {
+      document.querySelectorAll('[data-phone]').forEach((element) => {
+        element.textContent = contact.phoneDisplay;
+      });
+    }
   }
 
   const year = document.querySelector('#current-year');

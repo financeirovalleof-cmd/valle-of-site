@@ -1,4 +1,4 @@
-/* Contatos comerciais da Valle OF. Edite aqui quando algum dado mudar. */
+/* Contatos comerciais da Valle OF. Atualize os dados somente neste arquivo. */
 window.VALLE_CONTACT = {
   phoneDisplay: '+55 (61) 99904-5027',
   phoneDigits: '5561999045027',

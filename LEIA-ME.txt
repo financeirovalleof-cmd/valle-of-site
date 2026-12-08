@@ -1,0 +1,27 @@
+VALLE OF — NOVA VERSÃO DO SITE
+
+Arquivos incluídos:
+- index.html: conteúdo e estrutura da página.
+- styles.css: identidade visual, layout e responsividade.
+- script.js: menu móvel, contatos dinâmicos e ano do rodapé.
+- contact.js: telefone, e-mail e mensagem inicial do WhatsApp.
+
+ANTES DE PUBLICAR
+1. Mantenha a pasta assets atual do repositório.
+2. Não exclua assets/valle-of-logo.png nem assets/favicon.svg.
+3. Envie os quatro arquivos desta pasta para a raiz do repositório, substituindo os arquivos homônimos.
+4. Confirme que os nomes permanecem exatamente: index.html, styles.css, script.js e contact.js.
+5. Aguarde a publicação do GitHub Pages e confira o site em computador e celular.
+
+CONTATOS CONFIGURADOS
+WhatsApp: +55 (61) 99904-5027
+E-mail: financeirovalleof@gmail.com
+Mensagem inicial do WhatsApp: “Olá! Conheci a Valle OF pelo site e gostaria de conhecer melhor os serviços.”
+
+OBSERVAÇÕES
+- A marca principal continua sendo “Valle OF”, com espaço.
+- O nome institucional continua sendo “Valle Organização Financeira”.
+- Os oito serviços foram mantidos.
+- A aprovação final dos pagamentos continua sendo responsabilidade do cliente.
+- A emissão de NFS-e está condicionada à validação do cliente, à autorização formal válida e às regras e permissões do sistema competente.
+- A proposta preserva a paleta e a logo já utilizadas pelo site.
