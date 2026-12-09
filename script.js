@@ -63,6 +63,14 @@
         element.textContent = contact.phoneDisplay;
       });
     }
+
+    document.querySelectorAll('[data-whatsapp-plan]').forEach((link) => {
+      const planName = link.getAttribute('data-whatsapp-plan');
+      if (digits && planName) {
+        const planMessage = encodeURIComponent(`Olá! Gostaria de receber informações sobre o plano ${planName} da Valle OF.`);
+        link.href = `https://wa.me/${digits}?text=${planMessage}`;
+      }
+    });
   }
 
   const year = document.querySelector('#current-year');

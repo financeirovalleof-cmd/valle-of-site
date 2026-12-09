@@ -10,8 +10,9 @@ ANTES DE PUBLICAR
 1. Mantenha a pasta assets atual do repositório.
 2. Não exclua assets/valle-of-logo.png nem assets/favicon.svg.
 3. Envie os quatro arquivos desta pasta para a raiz do repositório, substituindo os arquivos homônimos.
-4. Confirme que os nomes permanecem exatamente: index.html, styles.css, script.js e contact.js.
-5. Aguarde a publicação do GitHub Pages e confira o site em computador e celular.
+4. A seção Planos foi inserida após Serviços e adicionada ao menu principal. A expressão “ciclos de processamento” foi substituída por “processamento financeiro [2, 3 ou 4] vezes por semana”, com explicação da frequência e dos limites de atendimento.
+5. Confirme que os nomes permanecem exatamente: index.html, styles.css, script.js e contact.js.
+6. Aguarde a publicação do GitHub Pages e confira o site em computador e celular.
 
 CONTATOS CONFIGURADOS
 WhatsApp: +55 (61) 99904-5027
@@ -22,6 +23,14 @@ OBSERVAÇÕES
 - A marca principal continua sendo “Valle OF”, com espaço.
 - O nome institucional continua sendo “Valle Organização Financeira”.
 - Os oito serviços foram mantidos.
+- Foi incluída a seção Planos, com os valores iniciais de R$ 1.090, R$ 1.690 e R$ 2.590.
+- Os links de cada plano abrem uma conversa de WhatsApp com mensagem específica.
 - A aprovação final dos pagamentos continua sendo responsabilidade do cliente.
 - A emissão de NFS-e está condicionada à validação do cliente, à autorização formal válida e às regras e permissões do sistema competente.
 - A proposta preserva a paleta e a logo já utilizadas pelo site.
+
+
+ESCLARECIMENTO SOBRE O PROCESSAMENTO FINANCEIRO
+- Cada rodada é um período programado para organizar, conferir e preparar movimentações e pendências encaminhadas pelo cliente.
+- A frequência indica o número de rodadas semanais e não representa atendimento contínuo ou disponibilidade diária.
+- Conciliações, atualizações do fluxo de caixa, relatórios e reuniões seguem as periodicidades expressamente indicadas em cada plano.
